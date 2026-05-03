@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: htmx
+    name: mysite
     runtime: ruby
     plan: free
     buildCommand: './bin/render-build.sh'
@@ -15,5 +15,5 @@ services:
       - key: WEB_CONCURRENCY
         value: 2
 databases:
-  - name: htmx-db
+  - name: mysite-db
     plan: free
