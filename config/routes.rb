@@ -13,8 +13,7 @@ Rails.application.routes.draw do
   scope "/clubhouse" do
     resources :posts, only: [ :new, :create, :index, :destroy, :edit, :update ]
     devise_for :users
-    root "posts#index"
   end
-  # root "posts#index"
+  root "posts#index"
   # resources :posts, only: [ :new, :create, :index, :destroy, :edit, :update ]
 end
